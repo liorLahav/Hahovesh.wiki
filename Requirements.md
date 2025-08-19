@@ -2,7 +2,7 @@
 <div dir="rtl" align="right">
 
 ## <span dir="rtl">דרישות ארגון החובש</span>
-## <span dir="rtl">דרישות פונקציונליות :</span>
+## <span dir="rtl">דרישות פונקציונליות</span>
 
 1.  <span dir="rtl">למערכת יהיה מצב שבת (ההתראות יתקבלו בצורת רטט
     יחודי)</span>
