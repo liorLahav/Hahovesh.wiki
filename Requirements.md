@@ -1,8 +1,8 @@
 [Requirements.docx](https://github.com/user-attachments/files/19039959/Requirements.docx)
+<div dir="rtl" align="right">
 
-<span dir="rtl">דרישות ארגון החובש</span>
-
-<span dir="rtl">דרישות פונקציונליות :</span>
+## <span dir="rtl">דרישות ארגון החובש</span>
+## <span dir="rtl">דרישות פונקציונליות :</span>
 
 1.  <span dir="rtl">למערכת יהיה מצב שבת (ההתראות יתקבלו בצורת רטט
     יחודי)</span>
@@ -35,3 +35,5 @@
 
 5.  <span dir="rtl">לאחר שעה מסיום האירוע המידע על המקרה ימחק מהמכשיר של
     הכונן.</span>
+</div># ## ### 
+***
