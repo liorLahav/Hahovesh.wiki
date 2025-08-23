@@ -1,4 +1,3 @@
-[Use case tamplate.docx](https://github.com/user-attachments/files/19039981/Use.case.tamplate.docx)
 
 <div dir="rtl" lang="he" align="right">
 
