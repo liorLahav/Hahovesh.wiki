@@ -78,15 +78,18 @@ cp .env.example .env   # Add Firebase credentials here
 Running
 npx expo run:android
 
-📂 Project Structure
+## 📂 Project Structure
+
+```text
 Hahovesh/
-├── app/                # Screens (auth, main app, etc.)
-├── components/         # Shared UI components
-├── hooks/              # Context providers & custom hooks
-├── services/           # Firebase and API calls
-├── data/               # Schemas and configs
-├── assets/             # Static files
-└── functions/          # Firebase Cloud Functions
+├── app/                          # Screens (auth, main app, etc.)
+├── components/                   # Shared UI components
+├── hooks/                        # Context providers & custom hooks
+├── services/                     # Firebase and API calls
+├── data/                         # Schemas and configs
+├── assets/                       # Static files
+└── functions/                    # Firebase Cloud Functions
+```
 
 👤 Permissions & Workflow
 
